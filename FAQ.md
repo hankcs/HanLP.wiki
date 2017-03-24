@@ -47,3 +47,9 @@ https://github.com/hankcs/HanLP/issues/444
 ## 人名、地名、机构名识别错误
 https://github.com/hankcs/HanLP/issues/407
 
+## 如何把自己的词典打包进Portable的jar包？如何替换jar包中的词典？
+1. HanLP已经留有完善的IO接口、配置文件，不推荐使用如此丑陋的方法破坏类库的完整性。
+2. 一意孤行的用户请参考如下资料：
+3. https://github.com/hankcs/HanLP/issues/380
+4. https://github.com/hankcs/HanLP/issues/182
+
