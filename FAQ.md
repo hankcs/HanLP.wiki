@@ -26,7 +26,7 @@ HanLP只兼容文本格式的CRF++模型，只有文本才是世界通用的，�
 2. https://github.com/hankcs/HanLP/issues/419
 
 ## 为什么某某分词器可以分出这个词而某某分词器不能？为什么不能按我的分词标准来？
-0. 分词标准取决于语料库标准，在开发分词器之前一切都确定了。
+0. 分词标准取决于语料库标准，在开发分词器之前就一切都确定了。
 1. HanLP附带了训练工具，欢迎按你的标准自备语料，然后用此工具训练。
 
 ## 有没有客服？QQ群？论坛？版主？
@@ -44,6 +44,14 @@ https://github.com/hankcs/HanLP/issues/448
 ## 自定义词典报错java.lang.NumberFormatException: For input string
 https://github.com/hankcs/HanLP/issues/444
 
+## 某个句子分词结果错误
+1. 可以通过增删改BiGram、CoreDictionary相应词条纠正错误。这种纠正方式类似于一种“增量训练”，对统计模型的破坏最小。
+2. 参考实例：https://github.com/hankcs/HanLP/issues/384
+
+## 加入自定义词性后发生ArrayIndexOutOfBoundsException
+1. 参考https://github.com/hankcs/HanLP/issues?utf8=%E2%9C%93&q=%E5%8F%8D%E5%B0%84
+2. 重申目前的策略：警告信息已经说得很明白了，谨遵医嘱即可。如果你解决了某个JDK版本上的反射错误，欢迎提交patch，这样下个版本你就不用手动改代码了，其他人也能受惠。
+
 ## 人名、地名、机构名识别错误
 https://github.com/hankcs/HanLP/issues/407
 
@@ -52,4 +60,8 @@ https://github.com/hankcs/HanLP/issues/407
 2. 一意孤行的用户请参考如下资料：
 3. https://github.com/hankcs/HanLP/issues/380
 4. https://github.com/hankcs/HanLP/issues/182
+
+## 如何让读取jar包中的文件？
+1. 实现com.hankcs.hanlp.corpus.io.IIOAdapter接口即可在不同的平台（HDFS、Redis等）上运行HanLP
+2. 这些“平台”这包括且不限于jar包，如果你写一个TapeIOAdapter，你甚至可以从磁带中加载HanLP的data。
 
