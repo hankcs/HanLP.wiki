@@ -35,7 +35,8 @@ HanLP只兼容文本格式的CRF++模型，只有文本才是世界通用的，�
 
 ## Solr\ElasticSearch集成报错、自定义词典、停用词？
 1. 我只开发过Lucene插件。Solr\ElasticSearch理论上应该基于Lucene。
-2. 但其他插件作者可能有自己的实现，并没有调用HanLP的自定义词典、停用词功能。所以推荐不依赖插件，直接用Lucene或solr自带的filter实现停用词。
+2. 但其他插件作者可能有自己的实现，并没有调用HanLP的自定义词典、停用词功能。所以推荐不依赖插件，直接用Lucene\Solr\ES自带的filter机制实现停用词。
+3. 这实际上是一种业务逻辑的分离，分词和过滤本来就应该是两个不同的业务。既然Lucene官方都是将其分离开来，我们为何要越俎代庖呢？
 3. 不过我可以提供额外帮助，只需你fork一份，用JUnit复现你的问题，提供友好的开发测试环境。
 
 ## 项目打包，如何把hanlp.properties打包进jar？
@@ -61,7 +62,14 @@ https://github.com/hankcs/HanLP/issues/407
 3. https://github.com/hankcs/HanLP/issues/380
 4. https://github.com/hankcs/HanLP/issues/182
 
-## 如何让读取jar包中的文件？
+## 如何读取jar包中的文件？
 1. 实现com.hankcs.hanlp.corpus.io.IIOAdapter接口即可在不同的平台（HDFS、Redis等）上运行HanLP
 2. 这些“平台”这包括且不限于jar包，如果你写一个TapeIOAdapter，你甚至可以从磁带中加载HanLP的data。
+
+## 默认的停用词过滤器不满意
+1. 参考com.hankcs.demo.DemoStopWord写个自己的FILTER就行了。
+2. https://github.com/hankcs/HanLP/issues?utf8=%E2%9C%93&q=filter
+
+## 同义词\语义距离算法原理
+https://github.com/hankcs/HanLP/issues/91
 
