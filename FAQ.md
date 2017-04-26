@@ -5,7 +5,7 @@
 ---
 ## 为什么修改了词典还是没有效果？
 - 修改了任何词典都必须删除缓存才能生效，请仔细阅读文档！
-- 请遵循首页文档HanLP词典格式，目前该格式规范暂不支持含有空格的词条。
+- 请遵循首页文档HanLP词典格式，目前该txt格式不支持含有空格的词条，csv才支持
 - 基于统计模型的分词器不保证词典中的词语一定被切分出来。
 
 ## 为什么自定义词典加载失败？
@@ -64,12 +64,13 @@ https://github.com/hankcs/HanLP/issues/407
 
 ## 如何读取jar包中的文件？
 1. 实现com.hankcs.hanlp.corpus.io.IIOAdapter接口即可在不同的平台（HDFS、Redis等）上运行HanLP
-2. 这些“平台”这包括且不限于jar包，如果你写一个TapeIOAdapter，你甚至可以从磁带中加载HanLP的data。
+2. 这些“平台”包括且不限于jar包，如果你写一个TapeIOAdapter，你甚至可以从磁带中加载HanLP的data。
 
 ## 默认的停用词过滤器不满意
 1. 参考com.hankcs.demo.DemoStopWord写个自己的FILTER就行了。
 2. https://github.com/hankcs/HanLP/issues?utf8=%E2%9C%93&q=filter
 
 ## 同义词\语义距离算法原理
-https://github.com/hankcs/HanLP/issues/91
+1. https://github.com/hankcs/HanLP/issues/468
+2. https://github.com/hankcs/HanLP/issues/91
 
