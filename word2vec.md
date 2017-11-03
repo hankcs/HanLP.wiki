@@ -152,8 +152,11 @@ public interface TrainingCallback
 
 ### 加载模型
 
-WordVectorModel wordVectorModel = new WordVectorModel("msr_vectors.bin");
-	如果发生加载错误，内部会抛出`IOException`，用户请注意捕获。
+```
+WordVectorModel wordVectorModel = new WordVectorModel("msr.txt");
+```
+
+如果发生加载错误，内部会抛出`IOException`，用户请注意捕获。
 
 ### 计算两个词语的语义距离
 
