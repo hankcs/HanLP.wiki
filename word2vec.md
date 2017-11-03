@@ -32,7 +32,7 @@ usage:  com.hankcs.hanlp.mining.word2vec.Main [train_file] [model_path]
 第一个参数为训练语料的路径，第二个参数为模型保存路径，例子：
 
 ```
-java -cp word2vec-1.1.jar com.hankcs.word2vec.Main pku_training.utf8 pku_vectors.bin
+java -cp hanlp.jar com.hankcs.hanlp.mining.word2vec.Main pku_training.utf8 pku_vectors.txt
 ```
 
 输出：
