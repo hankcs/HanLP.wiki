@@ -277,7 +277,7 @@ System.out.println(wordVectorModel.nearest(king.minus(man).add(woman)));
 DocVectorModel docVectorModel = new DocVectorModel(new WordVectorModel("data/msr_vectors.bin"));
 ```
 
-	然后加载待查询的文档（不需要分词，内部会用NotionalTokenizer分词）：
+然后加载待查询的文档（不需要分词，内部会用NotionalTokenizer分词）：
 
 ```
 String[] documents = new String[]{
