@@ -13,7 +13,7 @@
 
 就英文测试而言，可以直接用著名的text8语料：http://mattmahoney.net/dc/text8.zip ，下载后解压，得到一个纯文本格式的text8文件。
 
-中文语料需要提前分词，用空格分割。最好直接将分词语料的标签去掉得到“黄金”语料，这样可以减小分词带来的误差。也可以预先收集大量文档，用HanLP分词后输出为纯文本。一个例子是[搜狗文本分类语料库mini版已分词.txt.zip](http://pan.baidu.com/s/1cbI7D0)，下载前请先阅读[搜狗实验室数据使用许可协议](https://www.sogou.com/labs/resource/tce.php)。该语料量级较小，训练出来的词向量覆盖词汇量较小，也不够准确，仅用于此处的快速演示。
+中文语料需要提前分词，用空格分割。最好直接将分词语料的标签去掉得到“黄金”语料，这样可以减小分词带来的误差（比如著名的[Sighan05分词语料](http://sighan.cs.uchicago.edu/bakeoff2005/)）。也可以预先收集大量文档，用HanLP分词后输出为纯文本。一个例子是[搜狗文本分类语料库mini版已分词.txt.zip](http://pan.baidu.com/s/1cbI7D0)，下载前请先阅读[搜狗实验室数据使用许可协议](https://www.sogou.com/labs/resource/tce.php)。这些语料量级较小，训练出来的词向量覆盖词汇量较小，也不够准确，仅用于此处的快速演示。
 
 在服务器允许的条件下，语料越大越好。一般取维基百科全站dump转为简体后训练，这样量级的语料才可能用于生产环境。有一些开源项目提供了预训练的词向量下载，比如：
 
@@ -32,7 +32,7 @@ usage:  com.hankcs.hanlp.mining.word2vec.Main [train_file] [model_path]
 第一个参数为训练语料的路径，第二个参数为模型保存路径，例子：
 
 ```
-java -cp hanlp.jar com.hankcs.hanlp.mining.word2vec.Main pku_training.utf8 pku_vectors.txt
+java -cp hanlp.jar com.hankcs.hanlp.mining.word2vec.Main msr_training.utf8 msr.txt
 ```
 
 输出：
@@ -45,7 +45,7 @@ java -cp hanlp.jar com.hankcs.hanlp.mining.word2vec.Main pku_training.utf8 pku_v
 学习率：0.000163  进度：99.67%  剩余时间：01 s
 训练结束，一共耗时：1 m 54 s 
 正在保存模型到磁盘中……
-模型已保存到：msr.bin
+模型已保存到：msr.txt
 ```
 
 以上数据在一台普通的IBM兼容机上得到：
@@ -166,7 +166,11 @@ WordVectorModel wordVectorModel = new WordVectorModel("msr_vectors.bin");
  * @return 余弦距离
  */
 public float similarity(String what, String with)
-	调用示例：
+```
+
+调用示例：
+
+```
 System.out.println(wordVectorModel.similarity("山东", "江苏"));
 System.out.println(wordVectorModel.similarity("山东", "上班"));
 ```
