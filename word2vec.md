@@ -350,8 +350,8 @@ public float similarity(Vector a, Vector b)
 ```
 public void testSimilarity() throws Exception
 {
-    System.out.println(docVectorModel.similarity("山西副省长贪污腐败开庭", "陕西村干部 受贿违纪"));
-    System.out.println(docVectorModel.similarity("山西副省长贪污腐败开庭", "股票基金 增长"));
+    System.out.println(docVectorModel.similarity("山西副省长贪污腐败开庭", "陕西村干部受贿违纪"));
+    System.out.println(docVectorModel.similarity("山西副省长贪污腐败开庭", "股票基金增长"));
 }
 ```
 
