@@ -275,13 +275,17 @@ System.out.println(wordVectorModel.nearest(king.minus(man).add(woman)));
 
 ```
 DocVectorModel docVectorModel = new DocVectorModel(new WordVectorModel("data/msr_vectors.bin"));
-	然后加载待查询的文档（需要预先分好词，用空格等分隔符分割，可以自定义分隔符）：
+```
+
+	然后加载待查询的文档（不需要分词，内部会用NotionalTokenizer分词）：
+
+```
 String[] documents = new String[]{
-        "山东 苹果 丰收",
-        "农民 在 江苏 种 水稻",
-        "奥运会 女排 夺冠",
-        "世界 锦标赛 胜出",
-        "中国 足球 失败",
+        "山东苹果丰收",
+        "农民在江苏种水稻",
+        "奥运会女排夺冠",
+        "世界锦标赛胜出",
+        "中国足球失败",
 };
 
 for (int i = 0; i < documents.length; i++)
