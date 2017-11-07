@@ -24,15 +24,44 @@
 为了方便测试，可以用命令行调用训练程序：
 
 ```
-java -cp hanlp.jar com.hankcs.hanlp.mining.word2vec.Main
-usage:  com.hankcs.hanlp.mining.word2vec.Main [train_file] [model_path]
-                [train_file] is the path to corpus.
-                [model_path] is where we save model.
+$ java -cp hanlp.jar com.hankcs.hanlp.mining.word2vec.Train
+word2vec Java toolkit v 0.1c
+
+Options:
+Parameters for training:
+	-output <file>
+		Use <file> to save the resulting word vectors / word clusters
+	-size <int>
+		Set size of word vectors; default is 100
+	-window <int>
+		Set max skip length between words; default is 5
+	-sample <float>
+		Set threshold for occurrence of words. Those that appear with higher frequency in the training data will be randomly down-sampled; default is 0.001, useful range is (0, 0.00001)
+	-hs
+		Use Hierarchical Softmax; default is not used
+	-negative <int>
+		Number of negative examples; default is 5, common values are 3 - 10 (0 = not used)
+	-threads <int>
+		Use <int> threads (default is the cores of local machine)
+	-iter <int>
+		Run more training iterations (default 5)
+	-min-count <int>
+		This will discard words that appear less than <int> times; default is 5
+	-alpha <float>
+		Set the starting learning rate; default is 0.025 for skip-gram and 0.05 for CBOW
+	-cbow
+		Use the continuous bag of words model; default is skip-gram model
+	-input <file>
+		Use text data from <file> to train the model
+
+Examples:
+java com.hankcs.hanlp.mining.word2vec.Train -input corpus.txt -output vectors.txt -size 200 -window 5 -sample 0.0001 -negative 5 -hs 0 -binary -cbow -iter 3
 ```
-第一个参数为训练语料的路径，第二个参数为模型保存路径，例子：
+
+参数与原版C程序兼容，至少需要指定训练语料的路径和模型保存路径，例子：
 
 ```
-java -cp hanlp.jar com.hankcs.hanlp.mining.word2vec.Main msr_training.utf8 msr.txt
+$ java -cp hanlp.jar com.hankcs.hanlp.mining.word2vec.Train -input msr_training.utf8 -output msr.txt
 ```
 
 输出：
@@ -46,6 +75,15 @@ java -cp hanlp.jar com.hankcs.hanlp.mining.word2vec.Main msr_training.utf8 msr.t
 训练结束，一共耗时：1 m 54 s 
 正在保存模型到磁盘中……
 模型已保存到：msr.txt
+```
+
+输出词向量的格式为文本形式，与原版C程序、以及大多数开源词向量程序的文本格式兼容。即满足：
+
+```
+n d
+word_1 [v_0 ... v_d]
+...
+word_n [v_0 ... v_d]
 ```
 
 以上数据在一台普通的IBM兼容机上得到：
