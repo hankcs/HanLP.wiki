@@ -81,9 +81,9 @@ $ java -cp hanlp.jar com.hankcs.hanlp.mining.word2vec.Train -input msr_training.
 
 ```
 n d
-word_1 [v_0 ... v_d]
+word_1 [v_1 ... v_d]
 ...
-word_n [v_0 ... v_d]
+word_n [v_1 ... v_d]
 ```
 
 以上数据在一台普通的IBM兼容机上得到：
