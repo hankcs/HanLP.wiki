@@ -17,7 +17,11 @@
 
 在服务器允许的条件下，语料越大越好。一般取维基百科全站dump转为简体后训练，这样量级的语料才可能用于生产环境。有一些开源项目提供了预训练的词向量下载，比如：
 
-- [fastText](https://s3-us-west-1.amazonaws.com/fasttext-vectors/wiki.zh.vec)
+
+| 词向量 | 语言 | 词汇量 | 维度 | 体积 |
+| --- | --- | --- | --- | --- |
+| [fastText](https://s3-us-west-1.amazonaws.com/fasttext-vectors/wiki.zh.vec) | 简繁混合 | 332647 | 300 | 861MB |
+| [polyglot](https://pan.baidu.com/s/1i5EgF1F) | 简体 | 100004 | 64 | 82MB|
 
 ### 命令行训练
 
