@@ -21,7 +21,7 @@
 | 词向量 | 语言 | 词汇量 | 维度 | 体积 |
 | --- | --- | --- | --- | --- |
 | [fastText](https://s3-us-west-1.amazonaws.com/fasttext-vectors/wiki.zh.vec) | 简繁混合 | 332647 | 300 | 861MB |
-| [polyglot](https://pan.baidu.com/s/1i5EgF1F) | 简体 | 100004 | 64 | 82MB|
+| [polyglot](https://pan.baidu.com/s/1sl0Ze7F) | 简体 | 100004 | 64 | 82MB|
 
 ### 命令行训练
 
