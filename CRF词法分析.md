@@ -1,6 +1,6 @@
 # CRF中文分词、词性标注与命名实体识别
 
-这是另一套基于CRF的词法分析系统，类似[感知机词法分析器](https://github.com/hankcs/HanLP/wiki/%E7%BB%93%E6%9E%84%E5%8C%96%E6%84%9F%E7%9F%A5%E6%9C%BA%E6%A0%87%E6%B3%A8%E6%A1%86%E6%9E%B6)，提供了完善的训练与分析接口。
+这是另一套[基于CRF的词法分析系统](https://github.com/hankcs/HanLP/blob/master/src/test/java/com/hankcs/demo/DemoCRFLexicalAnalyzer.java)，类似[感知机词法分析器](https://github.com/hankcs/HanLP/wiki/%E7%BB%93%E6%9E%84%E5%8C%96%E6%84%9F%E7%9F%A5%E6%9C%BA%E6%A0%87%E6%B3%A8%E6%A1%86%E6%9E%B6)，提供了完善的训练与分析接口。
 ![uml](http://wx1.sinaimg.cn/large/006Fmjmcly1fpvuqbfzq1j315o0iimzh.jpg)
 
 CRF的效果比感知机稍好一些，然而训练速度较慢，目前也不支持在线学习。
