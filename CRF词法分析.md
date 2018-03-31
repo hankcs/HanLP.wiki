@@ -121,6 +121,6 @@ CRF命名实体识别也是类似的用法，对应`CRFNERecognizer`。
 1. [CRF++模型格式说明](http://www.hankcs.com/nlp/the-crf-model-format-description.html)
 2. [CRF分词的纯Java实现](http://www.hankcs.com/nlp/segment/crf-segmentation-of-the-pure-java-implementation.html)
 3. [CRF++代码分析](http://www.hankcs.com/ml/crf-code-analysis.html)
-4. [crf4j](https://github.com/zhifac/crf4j) @zhifac
+4. 鸣谢：在zhifac的[crf4j](https://github.com/zhifac/crf4j) 基础上做了一些优化与改进
 5. [条件随机场](http://www.hankcs.com/ml/conditional-random-field.html)
 
