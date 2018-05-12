@@ -119,7 +119,7 @@ word_n [v_1 ... v_d]
 
 ```
 Word2VecTrainer trainerBuilder = new Word2VecTrainer();
-WordVectorModel wordVectorModel = trainerBuilder.train("data/msr_training.utf8.txt", "data/msr_vectors.bin");
+WordVectorModel wordVectorModel = trainerBuilder.train("data/msr_training.utf8.txt", "data/msr_vectors.txt");
 wordVectorModel.nearest("中国");
 ```
 
@@ -286,7 +286,7 @@ System.out.println(wordVectorModel.analogy("日本", "自民党", "共和党"));
 除了执行A-B+C之外，还可以执行任意线性运算。第一步需要先取得词语的向量：
 
 ```
-WordVectorModel wordVectorModel = new WordVectorModel("en-vectors.bin");
+WordVectorModel wordVectorModel = new WordVectorModel("en-vectors.txt");
 System.out.println(wordVectorModel.nearest("china"));
 System.out.println(wordVectorModel.analogy("king", "man", "woman"));
 
@@ -295,7 +295,7 @@ Vector man = wordVectorModel.vector("man");
 Vector woman = wordVectorModel.vector("woman");
 ```
 
-这里的en-vectors.bin是在英文语料上训练得到的词向量，所以可以处理英文。
+这里的en-vectors.txt是在英文语料上训练得到的词向量，所以可以处理英文。
 
 第二步执行线性运算，输送到nearest接口中获取跟运算结果向量最相似的词向量对应的词语及其相似度：
 
@@ -316,7 +316,7 @@ System.out.println(wordVectorModel.nearest(king.minus(man).add(woman)));
 只需要一个预先训练好的词向量模型即可：
 
 ```
-DocVectorModel docVectorModel = new DocVectorModel(new WordVectorModel("data/msr_vectors.bin"));
+DocVectorModel docVectorModel = new DocVectorModel(new WordVectorModel("data/msr_vectors.txt"));
 ```
 
 然后加载待查询的文档（不需要分词，内部会用NotionalTokenizer分词）：
