@@ -59,7 +59,7 @@ Parameters for training:
 		Use text data from <file> to train the model
 
 Examples:
-java com.hankcs.hanlp.mining.word2vec.Train -input corpus.txt -output vectors.txt -size 200 -window 5 -sample 0.0001 -negative 5 -hs 0 -binary -cbow -iter 3
+java com.hankcs.hanlp.mining.word2vec.Train -input corpus.txt -output vectors.txt -size 200 -window 5 -sample 0.0001 -negative 5 -hs 0 -binary -cbow 1 -iter 3
 ```
 
 参数与原版C程序兼容，至少需要指定训练语料的路径和模型保存路径，例子：
