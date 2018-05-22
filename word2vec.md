@@ -41,8 +41,8 @@ Parameters for training:
 		Set max skip length between words; default is 5
 	-sample <float>
 		Set threshold for occurrence of words. Those that appear with higher frequency in the training data will be randomly down-sampled; default is 0.001, useful range is (0, 0.00001)
-	-hs
-		Use Hierarchical Softmax; default is not used
+	-hs <int>
+		Use Hierarchical Softmax; default is 0 (not used)
 	-negative <int>
 		Number of negative examples; default is 5, common values are 3 - 10 (0 = not used)
 	-threads <int>
@@ -53,8 +53,8 @@ Parameters for training:
 		This will discard words that appear less than <int> times; default is 5
 	-alpha <float>
 		Set the starting learning rate; default is 0.025 for skip-gram and 0.05 for CBOW
-	-cbow
-		Use the continuous bag of words model; default is skip-gram model
+	-cbow <int>
+		Use the continuous bag of words model; default is 1 (use 0 for skip-gram model)
 	-input <file>
 		Use text data from <file> to train the model
 
