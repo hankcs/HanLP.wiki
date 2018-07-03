@@ -3,7 +3,7 @@
 这是另一套[基于CRF的词法分析系统](https://github.com/hankcs/HanLP/blob/master/src/test/java/com/hankcs/demo/DemoCRFLexicalAnalyzer.java)，类似[感知机词法分析器](https://github.com/hankcs/HanLP/wiki/%E7%BB%93%E6%9E%84%E5%8C%96%E6%84%9F%E7%9F%A5%E6%9C%BA%E6%A0%87%E6%B3%A8%E6%A1%86%E6%9E%B6)，提供了完善的训练与分析接口。
 ![uml](http://wx1.sinaimg.cn/large/006Fmjmcly1fpvuqbfzq1j315o0iimzh.jpg)
 
-CRF的效果比感知机稍好一些，然而训练速度较慢，目前也不支持在线学习。
+CRF的效果比感知机稍好一些，然而训练速度较慢，也不支持在线学习。
 
 默认模型训练自[OpenCorpus/pku98/199801.txt](https://github.com/hankcs/OpenCorpus/tree/master/pku98)，随`1.6.2`以上版本发布。
 
@@ -50,11 +50,7 @@ crf_learn cws-template.txt cws-corpus.tsv cws -t
 - 此处必须使用`-t`命令CRF++输出文本格式的模型`cws.txt`
 - HanLP只兼容CRF++的文本模型，不兼容二进制
 
-最后利用HanLP中的`crf_learn`将`cws.txt`转换为HanLP的私有二进制格式：
-
-```
-java -cp hanlp.jar com.hankcs.hanlp.model.crf.crfpp.crf_learn -C cws.txt cws.bin 
-```
+将`cws.txt`格式的模型传入`CRFSegmenter`或`CRFLexicalAnalyzer`的构造函数即可创建分词器，同时HanLP会自动创建二进制缓存`.txt.bin`，下次加载耗时将控制在数百毫秒内。
 
 ### 预测
 
