@@ -5,7 +5,7 @@
 
 CRF的效果比感知机稍好一些，然而训练速度较慢，也不支持在线学习。
 
-默认模型训练自[OpenCorpus/pku98/199801.txt](http://hanlp.linrunsoft.com/release/corpus/pku98.zip)，随`1.6.2`以上版本发布。
+默认模型训练自[OpenCorpus/pku98/199801.txt](http://file.hankcs.com/corpus/pku98.zip)，随`1.6.2`以上版本发布。
 
 语料格式等与[感知机词法分析器](https://github.com/hankcs/HanLP/wiki/%E7%BB%93%E6%9E%84%E5%8C%96%E6%84%9F%E7%9F%A5%E6%9C%BA%E6%A0%87%E6%B3%A8%E6%A1%86%E6%9E%B6)相同，请先阅读《[感知机词法分析器](https://github.com/hankcs/HanLP/wiki/%E7%BB%93%E6%9E%84%E5%8C%96%E6%84%9F%E7%9F%A5%E6%9C%BA%E6%A0%87%E6%B3%A8%E6%A1%86%E6%9E%B6)》。
 
