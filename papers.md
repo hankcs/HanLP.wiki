@@ -144,8 +144,5 @@
 126. Peixia, Wang, et al. "[Using Intelligent System to Extract Search Terms for Sci-Tech Novelty Retrieval](https://heinonline.org/hol-cgi-bin/get_pdf.cgi?handle=hein.journals/theopju13&section=17)." _Data Analysis and Knowledge Discovery_. 2016
 127. 王培霞, et al. "[科技查新中检索词智能抽取系统的设计与实现](http://www.hnyfyx.cn:8080/Jwk3_yfyx/CN/article/downloadArticleFile.do?attachType=PDF&id=1057)." _数据分析与知识发现_. 2016
 128. Jiang, Lan, et al. "[Biterm pseudo document topic model for short text](http://www.marinefisheries.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=406)." _2016 IEEE 28th International Conference on Tools with Artificial Intelligence (ICTAI). IEEE_. 2016
-129. Zhou, Yeling "[Modulation of plant immunity by atmospheric CO2](http://www.hnyfyx.cn:8080/Jwk3_yfyx/CN/10.13217/j.scjpm.2018.0227)." __. 2016
-130. Turo, Chala Jefuka "[Genomic Analysis of Fungal Species Causing Ascochyta Blight in Field Pea](http://manu60.magtech.com.cn/biotech/CN/abstract/abstract508.shtml)." __. 2016
-131. Kravchenko, NS "[Features of Activity of the Civil Plaintiff, His Representative in the Criminal Proceedings of Proving a Civil Claim](https://heinonline.org/hol-cgi-bin/get_pdf.cgi?handle=hein.journals/juridsce2015&section=241)." _Jurid. Sci._. 2015
 
 
