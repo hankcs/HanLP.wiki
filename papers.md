@@ -14,7 +14,7 @@
 
 ## 引用了HanLP的论文
 
-这是一份在2019年8月通过[谷歌学术](https://scholar.google.com/scholar?q=hanlp)统计到的不完整列表，欢迎共同维护。
+这是一份在2019年8月通过[谷歌学术](https://scholar.google.com/scholar?as_ylo=2015&q=hanlp)统计到的不完整列表，欢迎共同维护。
 
 1. Guan, Xinxin, et al. "[An Automatic Text Summary Extraction Method Based on Improved TextRank and TF-IDF](https://iopscience.iop.org/article/10.1088/1757-899X/563/4/042015/meta)." _IOP Conference Series: Materials Science and Engineering. IOP Publishing_. 2019
 2. Chen, Liang, et al. "[Using natural language processing to extract clinically useful information from Chinese electronic medical records](https://www.sciencedirect.com/science/article/pii/S138650561830594X)." _International journal of medical informatics_. 2019
