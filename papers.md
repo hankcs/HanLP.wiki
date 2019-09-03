@@ -14,8 +14,9 @@
 
 ## 引用了HanLP的论文
 
-这是一份在2019年8月通过[谷歌学术](https://scholar.google.com/scholar?as_ylo=2015&q=hanlp)统计到的不完整列表，欢迎共同维护。
+这是一份在2019年9月通过[谷歌学术](https://scholar.google.com/scholar?as_ylo=2015&q=hanlp)统计到的不完整列表，欢迎共同维护。
 
+### 2019
 1. Guan, Xinxin, et al. "[An Automatic Text Summary Extraction Method Based on Improved TextRank and TF-IDF](https://iopscience.iop.org/article/10.1088/1757-899X/563/4/042015/meta)." _IOP Conference Series: Materials Science and Engineering. IOP Publishing_. 2019
 2. Chen, Liang, et al. "[Using natural language processing to extract clinically useful information from Chinese electronic medical records](https://www.sciencedirect.com/science/article/pii/S138650561830594X)." _International journal of medical informatics_. 2019
 3. Mazodier, Pierric, et al. "[Active Reading for Intercomprehension Between Sinogramic Languages](https://hal.archives-ouvertes.fr/hal-02165613/)." __. 2019
@@ -45,6 +46,7 @@
 27. 江俊, et al. "[基于峰值密度聚类的电信业投诉热点话题检测方法](http://www.infocomm-journal.com/dxkx/CN/abstract/abstract168569.shtml)." _电信科学_. 2019
 28. Huang, Subin, et al. "[An unsupervised approach for learning a Chinese IS-A taxonomy from an unstructured corpus](https://www.sciencedirect.com/science/article/pii/S0950705119303363)." _Knowledge-Based Systems_. 2019
 29. Long, Zi, et al. "[Collecting Indicators of Compromise from Unstructured Text of Cybersecurity Articles using Neural-Based Sequence Labelling](https://arxiv.org/abs/1907.02636)." _arXiv preprint arXiv:1907.02636_. 2019
+### 2018
 30. Shao, Lijie, et al. "[An Efficient Expansion Word Extraction Algorithm for Educational Video](https://ieeexplore.ieee.org/abstract/document/8634780/)." _2018 7th International Conference on Digital Home (ICDH). IEEE_. 2018
 31. Lin, Kunhui, et al. "[How to Enhance Chinese Word Segmentation Using Knowledge Graphs](https://ieeexplore.ieee.org/abstract/document/8468759/)." _2018 13th International Conference on Computer Science \& Education (ICCSE). IEEE_. 2018
 32. Luo, Ling, et al. "[DUTIR at the CCKS-2018 Task1: A Neural Network Ensemble Approach for Chinese Clinical Named Entity Recognition](http://ceur-ws.org/Vol-2242/paper02.pdf)." _CCKS Tasks_. 2018
@@ -98,6 +100,7 @@
 80. Tuulonen, Hanna, et al. "[News Automation: The rewards, risks and realities of'machine journlism'](https://cris.vtt.fi/en/publications/news-automation-the-rewards-risks-and-realities-of-machine-journl)." __. 2018
 81. Lv, Jinna, et al. "[StoryRoleNet: Social Network Construction of Role Relationship in Video](https://ieeexplore.ieee.org/abstract/document/8353310/)." _IEEE Access_. 2018
 82. Shen, Ying, et al. "[Gastroenterology ontology construction using synonym identification and relation extraction](https://ieeexplore.ieee.org/abstract/document/8425033/)." _IEEE Access_. 2018
+### 2017
 83. Hui, Li, et al. "[A Study of Extraction Methods for Incident Subject Terms Based on Left-Right Branch and Between-Class Distribution Entropies](https://ieeexplore.ieee.org/abstract/document/8265127/)." _2017 13th International Conference on Semantics, Knowledge and Grids (SKG). IEEE_. 2017
 84. Zhu, Yueqin, et al. "[Intelligent learning for knowledge graph towards geological data](https://www.hindawi.com/journals/sp/2017/5072427/abs/)." _Scientific Programming_. 2017
 85. Xia, Guoqing, et al. "[Lexicon-based semi-CRF for Chinese clinical text word segmentation](https://ieeexplore.ieee.org/abstract/document/8359512/)." _2017 International Conference on Progress in Informatics and Computing (PIC). IEEE_. 2017
@@ -124,6 +127,7 @@
 106. Wu, Xiaoyang, et al. "[The CRFs-based Chinese open entity relation extraction](https://ieeexplore.ieee.org/abstract/document/8005508/)." _2017 IEEE Second International Conference on Data Science in Cyberspace (DSC). IEEE_. 2017
 107. 刘泽锦, et al. "[同主题词短文本分类算法中 BTM 的应用与改进 ①](http://www.c-s-a.org.cn/csa/ch/reader/create_pdf.aspx?file_no=6071&flag=1&year_id=11&quarter_id=)." __. 2017
 108. An, Yanxin, et al. "[Sentiment analysis for short Chinese text based on character-level methods](https://ieeexplore.ieee.org/abstract/document/7886093/)." _2017 9th International Conference on Knowledge and Smart Technology (KST). IEEE_. 2017
+### 2016
 109. Chen, WANG, et al. "[Retweet Prediction in Sina Weibo Based on Entity-Level Sentiment Analysis](http://www.dpi-proceedings.com/index.php/dtcse/article/view/7593)." _DEStech Transactions on Computer Science and Engineering_. 2016
 110. Dong, Zhenjiang, et al. "[A demonstration of qa system based on knowledge base](https://link.springer.com/chapter/10.1007/978-3-319-45817-5_69)." _Asia-Pacific Web Conference. Springer_. 2016
 111. Xu, Jing, et al. "[An Unsupervised Method for Entity Mentions Extraction in Chinese Text](https://link.springer.com/chapter/10.1007/978-3-319-49178-3_25)." _Asia-Pacific Services Computing Conference. Springer_. 2016
