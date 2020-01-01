@@ -1,1 +1,1 @@
-HanLP: Han Language Processing ——开源自由的汉语言处理包
+HanLP: Han Language Processing - Natural Language Processing for the next decade
