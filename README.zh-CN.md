@@ -10,7 +10,7 @@
 pip install hanlp
 ```
 
-要求Python 3.6以上，支持，推荐GPU/TPU。
+要求Python 3.6以上，支持Windows，推荐GPU/TPU。
 
 ## 快速上手
 
