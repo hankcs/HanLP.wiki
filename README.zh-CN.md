@@ -243,7 +243,7 @@ pipeline = hanlp.pipeline() \
 }
 ```
 
-中文处理和英文一摸一样，事实上，HanLP2.0认为所有人类语言都是统一的符号系统：
+中文处理和英文一模一样，事实上，HanLP2.0认为所有人类语言都是统一的符号系统：
 
 ```python
 >>> print(pipeline(text))
