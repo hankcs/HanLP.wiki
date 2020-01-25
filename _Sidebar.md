@@ -1,5 +1,5 @@
 * [首页](Home)
-* [2.0文档](https://github.com/hankcs/HanLP/wiki/README.zh-CN)🔥🔥
+* [2.0文档](https://github.com/hankcs/HanLP/tree/doc-zh)🔥🔥
 * [编译运行](编译运行)
 * 词法分析
   * HMM
