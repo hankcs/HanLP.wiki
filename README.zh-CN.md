@@ -1,8 +1,8 @@
 # HanLP: Han Language Processing
 
-[1.x版](https://github.com/hankcs/HanLP/tree/1.x) | [论坛](https://bbs.hankcs.com/) | [英文](https://github.com/hankcs/HanLP/blob/master/README.md)
+ [English](https://github.com/hankcs/HanLP/tree/master) | [1.x版](https://github.com/hankcs/HanLP/tree/1.x) | [论坛](https://bbs.hankcs.com/)
 
-面向生产环境的多语种NLP工具包，基于 TensorFlow 2.0，目标是普及学术界最前沿的技术到工业界。HanLP具备功能完善、性能高效、架构清晰、语料时新、可自定义的特点。内部算法经过工业界和学术界考验，配套书籍[《自然语言处理入门》](http://nlp.hankcs.com/book.php)已经出版。目前，基于深度学习的HanLP 2.0正处于alpha测试阶段，欢迎加入[蝴蝶效应](https://bbs.hankcs.com/)参与讨论，或者反馈bug和功能请求到[issue区](https://github.com/hankcs/HanLP/issues)。Java用户请使用[1.x分支](https://github.com/hankcs/HanLP/tree/1.x) ，经典稳定，永久维护。RESTful API正在开发中，2.0正式版将支持包括Java、Python在内的开发语言。
+面向生产环境的多语种自然语言处理工具包，基于 TensorFlow 2.0，目标是普及落地最前沿的NLP技术。HanLP具备功能完善、性能高效、架构清晰、语料时新、可自定义的特点。内部算法经过工业界和学术界考验，配套书籍[《自然语言处理入门》](http://nlp.hankcs.com/book.php)已经出版。目前，基于深度学习的HanLP 2.0正处于alpha测试阶段，未来将实现知识图谱、问答系统、自动摘要、文本语义相似度、指代消解、三元组抽取、实体链接等功能。欢迎加入[蝴蝶效应](https://bbs.hankcs.com/)参与讨论，或者反馈bug和功能请求到[issue区](https://github.com/hankcs/HanLP/issues)。Java用户请使用[1.x分支](https://github.com/hankcs/HanLP/tree/1.x) ，经典稳定，永久维护。RESTful API正在开发中，2.0正式版将支持包括Java、Python在内的开发语言。
 
  ## 安装
 
@@ -10,20 +10,20 @@
 pip install hanlp
 ```
 
-要求Python 3.6以上，支持Windows，推荐GPU/TPU。
+要求Python 3.6以上，支持Windows，可以在CPU上运行，推荐GPU/TPU。
 
 ## 快速上手
 
-### 分词（中文分词、英文分词、任意语种分词）
+### 分词（中文分词、中文斷詞、英文分词、任意语种分词）
 
-作为终端用户，第一步需要从磁盘或网络加载预训练模型。比如，此处用两行代码加载一个名为 `CTB6_CONVSEG` 的分词模型。
+作为终端用户，第一步需要从磁盘或网络加载预训练模型。比如，此处用两行代码加载一个名为 `PKU_NAME_MERGED_SIX_MONTHS_CONVSEG` 的分词模型。
 
 ```python
 >>> import hanlp
->>> tokenizer = hanlp.load('CTB6_CONVSEG')
+>>> tokenizer = hanlp.load('PKU_NAME_MERGED_SIX_MONTHS_CONVSEG')
 ```
 
-HanLP 会自动将 `CTB6_CONVSEG` 解析为一个[URL](https://file.hankcs.com/hanlp/cws/ctb6-convseg-cws_20191230_184525.zip)，然后自动下载并解压。由于庞大的用户量，万一下载失败请重试或参考提示手动下载。 
+HanLP 会自动将 `PKU_NAME_MERGED_SIX_MONTHS_CONVSEG` 解析为一个URL，然后自动下载并解压。由于巨大的用户量，万一下载失败请重试或参考提示手动下载。 
 
 一旦模型下载完毕，即可将`tokenizer`当成一个函数调用：
 
@@ -40,9 +40,9 @@ HanLP 会自动将 `CTB6_CONVSEG` 解析为一个[URL](https://file.hankcs.com/h
 ['Do', "n't", 'go', 'gentle', 'into', 'that', 'good', 'night', '.']
 ```
 
-#### 再进一步
+#### 并行
 
-好消息，你可以运行得更快。在深度学习的时代，批处理通常带来`batch_size`的加速比。你可以并行切分多个句子，代价是消耗更多GPU内存。
+好消息，你可以运行得更快。在深度学习的时代，批处理通常带来`batch_size`的加速比。你可以并行切分多个句子，代价是消耗更多GPU显存。
 
 ```python
 >>> tokenizer(['萨哈夫说，伊拉克将同联合国销毁伊拉克大规模杀伤性武器特别委员会继续保持合作。',
@@ -55,15 +55,15 @@ HanLP 会自动将 `CTB6_CONVSEG` 解析为一个[URL](https://file.hankcs.com/h
 
 就是如此简单，你现在已经能够将HanLP提供的最新的深度学习模型应用到你的研究和工作中了。下面是一些小技巧：
 
-- 打印 `hanlp.pretrained.ALL` 来列出HanLP中的所有预训练模型。比如，`PKU_NAME_MERGED_SIX_MONTHS_CONVSEG`是一个更好用的分词模型。
+- 打印 `hanlp.pretrained.ALL` 来列出HanLP中的所有预训练模型。比如，`CTB6_CONVSEG`是在CTB6上训练的分词模型。
 
 - 参考[demo](https://github.com/hankcs/HanLP/blob/master/tests/demo/zh/demo_cws_trie.py)挂载用户词典，或嵌入正则表达式来应对你的业务逻辑。
 
 - 使用 `hanlp.pretrained.*` 来分门别类地浏览预训练模型，你还可以通过变量来加载模型。
 
   ```python
-  >>> hanlp.pretrained.cws.CTB6_CONVSEG
-  'https://file.hankcs.com/hanlp/cws/ctb6-convseg-cws_20191230_184525.zip'
+  >>> hanlp.pretrained.cws.PKU_NAME_MERGED_SIX_MONTHS_CONVSEG
+  'https://file.hankcs.com/hanlp/cws/pku98_6m_conv_ngram_20200110_134736.zip'
   ```
 
 ### 词性标注
@@ -122,19 +122,19 @@ accuracy:  99.37%; precision:  94.79%; recall:  95.65%; FB1:  95.22
 
 ### 依存句法分析
 
-句法分析是NLP的核心任务，在许多学者和面试官看来，不懂句法分析的人不配自称NLP研究者或工程师。然而通过HanLP，只需两行代码即可完成句法分析。
+句法分析是NLP的核心任务，在许多硬派的学者和面试官看来，不懂句法分析的人称不上NLP研究者或工程师。然而通过HanLP，只需两行代码即可完成句法分析。
 
 ```python
 >>> syntactic_parser = hanlp.load(hanlp.pretrained.dep.PTB_BIAFFINE_DEP_EN)
 >>> print(syntactic_parser([('Is', 'VBZ'), ('this', 'DT'), ('the', 'DT'), ('future', 'NN'), ('of', 'IN'), ('chamber', 'NN'), ('music', 'NN'), ('?', '.')]))
-1	Is	_	VBZ	_	_	4	cop	_	_
-2	this	_	DT	_	_	4	nsubj	_	_
-3	the	_	DT	_	_	4	det	_	_
-4	future	_	NN	_	_	0	root	_	_
-5	of	_	IN	_	_	4	prep	_	_
-6	chamber	_	NN	_	_	7	nn	_	_
-7	music	_	NN	_	_	5	pobj	_	_
-8	?	_	.	_	_	4	punct	_	_
+1 Is  _ VBZ _ _ 4 cop _ _
+2 this  _ DT  _ _ 4 nsubj _ _
+3 the _ DT  _ _ 4 det _ _
+4 future  _ NN  _ _ 0 root  _ _
+5 of  _ IN  _ _ 4 prep  _ _
+6 chamber _ NN  _ _ 7 nn  _ _
+7 music _ NN  _ _ 5 pobj  _ _
+8 ? _ . _ _ 4 punct _ _
 ```
 
 句法分析器的输入是单词列表及词性列表，输出是 CoNLL-X 格式[^conllx]的句法树，用户可通过 `CoNLLSentence` 类来操作句法树。一个中文例子:
@@ -142,15 +142,15 @@ accuracy:  99.37%; precision:  94.79%; recall:  95.65%; FB1:  95.22
 ```python
 >>> syntactic_parser = hanlp.load(hanlp.pretrained.dep.CTB7_BIAFFINE_DEP_ZH)
 >>> print(syntactic_parser([('中国', 'NR'),('批准', 'VV'),('设立', 'VV'),('了', 'AS'),('三十万', 'CD'),('家', 'M'),('外商', 'NN'),('投资', 'NN'), ('企业', 'NN')]))
-1	中国	_	NR	_	_	2	nsubj	_	_
-2	批准	_	VV	_	_	0	root	_	_
-3	设立	_	VV	_	_	2	ccomp	_	_
-4	了	_	AS	_	_	3	asp	_	_
-5	三十万	_	CD	_	_	6	nummod	_	_
-6	家	_	M	_	_	9	clf	_	_
-7	外商	_	NN	_	_	9	nn	_	_
-8	投资	_	NN	_	_	9	nn	_	_
-9	企业	_	NN	_	_	3	dobj	_	_
+1 中国  _ NR  _ _ 2 nsubj _ _
+2 批准  _ VV  _ _ 0 root  _ _
+3 设立  _ VV  _ _ 2 ccomp _ _
+4 了 _ AS  _ _ 3 asp _ _
+5 三十万 _ CD  _ _ 6 nummod  _ _
+6 家 _ M _ _ 9 clf _ _
+7 外商  _ NN  _ _ 9 nn  _ _
+8 投资  _ NN  _ _ 9 nn  _ _
+9 企业  _ NN  _ _ 3 dobj  _ _
 ```
 
 关于句法标签，请参考[《自然语言处理入门》](http://nlp.hankcs.com/book.php)第11章，或等待正式文档。
@@ -162,17 +162,17 @@ accuracy:  99.37%; precision:  94.79%; recall:  95.65%; FB1:  95.22
 ```python
 >>> semantic_parser = hanlp.load(hanlp.pretrained.sdp.SEMEVAL15_PAS_BIAFFINE_EN)
 >>> print(semantic_parser([('Is', 'VBZ'), ('this', 'DT'), ('the', 'DT'), ('future', 'NN'), ('of', 'IN'), ('chamber', 'NN'), ('music', 'NN'), ('?', '.')]))
-1	Is	_	VBZ	_	_	0	ROOT	_	_
-2	this	_	DT	_	_	1	verb_ARG1	_	_
-3	the	_	DT	_	_	0	ROOT	_	_
-4	future	_	NN	_	_	1	verb_ARG2	_	_
-4	future	_	NN	_	_	3	det_ARG1	_	_
-4	future	_	NN	_	_	5	prep_ARG1	_	_
-5	of	_	IN	_	_	0	ROOT	_	_
-6	chamber	_	NN	_	_	0	ROOT	_	_
-7	music	_	NN	_	_	5	prep_ARG2	_	_
-7	music	_	NN	_	_	6	noun_ARG1	_	_
-8	?	_	.	_	_	0	ROOT	_	_
+1 Is  _ VBZ _ _ 0 ROOT  _ _
+2 this  _ DT  _ _ 1 verb_ARG1 _ _
+3 the _ DT  _ _ 0 ROOT  _ _
+4 future  _ NN  _ _ 1 verb_ARG2 _ _
+4 future  _ NN  _ _ 3 det_ARG1  _ _
+4 future  _ NN  _ _ 5 prep_ARG1 _ _
+5 of  _ IN  _ _ 0 ROOT  _ _
+6 chamber _ NN  _ _ 0 ROOT  _ _
+7 music _ NN  _ _ 5 prep_ARG2 _ _
+7 music _ NN  _ _ 6 noun_ARG1 _ _
+8 ? _ . _ _ 0 ROOT  _ _
 ```
 
 HanLP实现了最先进的biaffine[^biaffine] 模型，支持任意语种的语义依存分析：
@@ -180,24 +180,24 @@ HanLP实现了最先进的biaffine[^biaffine] 模型，支持任意语种的语�
 ```python
 >>> semantic_parser = hanlp.load(SEMEVAL16_NEWS_BIAFFINE_ZH)
 >>> print(semantic_parser([('中国', 'NR'),('批准', 'VV'),('设立', 'VV'),('了', 'AS'),('三十万', 'CD'),('家', 'M'),('外商', 'NN'),('投资', 'NN'), ('企业', 'NN')]))
-1	中国	_	NR	_	_	2	Agt	_	_
-1	中国	_	NR	_	_	3	Agt	_	_
-2	批准	_	VV	_	_	0	Root	_	_
-3	设立	_	VV	_	_	2	eProg	_	_
-4	了	_	AS	_	_	3	mTime	_	_
-5	三十万	_	CD	_	_	6	Quan	_	_
-6	家	_	M	_	_	9	Qp	_	_
-7	外商	_	NN	_	_	8	Agt	_	_
-8	投资	_	NN	_	_	9	rDatv	_	_
-9	企业	_	NN	_	_	2	Pat	_	_
-9	企业	_	NN	_	_	3	Prod	_	_
+1 中国  _ NR  _ _ 2 Agt _ _
+1 中国  _ NR  _ _ 3 Agt _ _
+2 批准  _ VV  _ _ 0 Root  _ _
+3 设立  _ VV  _ _ 2 eProg _ _
+4 了 _ AS  _ _ 3 mTime _ _
+5 三十万 _ CD  _ _ 6 Quan  _ _
+6 家 _ M _ _ 9 Qp  _ _
+7 外商  _ NN  _ _ 8 Agt _ _
+8 投资  _ NN  _ _ 9 rDatv _ _
+9 企业  _ NN  _ _ 2 Pat _ _
+9 企业  _ NN  _ _ 3 Prod  _ _
 ```
 
 输出依然是 `CoNLLSentence` 格式，只不过这次是一个图，图中任意节点可以有零个或任意多个中心词，比如 `中国` 有两个中心词 (ID 2 和 3)。语义依存关系可参考《[中文语义依存分析语料库](https://www.hankcs.com/nlp/sdp-corpus.html)》，或等待正式文档。
 
 ### 流水线
 
-既然句法和语义分析依赖于词性标注，而词性标注又依赖于分词。如果有一种类似于计算图的机制自动将这些模块串联起来就好了。HanLP设计的流水线可以灵活地将多个组件（统计模型或规则系统）灵活地组装起来：
+既然句法和语义分析依赖于词性标注，而词性标注又依赖于分词。如果有一种类似于计算图的机制自动将这些模块串联起来就好了。HanLP设计的流水线可以灵活地将多个组件（统计模型或规则系统）组装起来：
 
 ```python
 pipeline = hanlp.pipeline() \
@@ -208,7 +208,7 @@ pipeline = hanlp.pipeline() \
     .append(semantic_parser, input_key=('tokens', 'part_of_speech_tags'), output_key='semantic_dependencies')
 ```
 
-注意流水线的第一级管道是一个普通的Python函数 `split_sentence`，将文本拆分为句子。而`input_key`和`output_key`指定了这些管道的连接方式，你可以将这条流水线打印出来观察它的结构：
+注意流水线的第一级管道是一个普通的Python函数 `split_sentence`，用来将文本拆分为句子。而`input_key`和`output_key`指定了这些管道的连接方式，你可以将这条流水线打印出来观察它的结构：
 
 ```python
 >>> pipeline
@@ -332,7 +332,7 @@ print(classifier('前台客房服务态度非常好！早餐很丰富，房价�
 classifier.evaluate(CHNSENTICORP_ERNIE_TEST, save_dir=save_dir)
 ```
 
-由于BERT模型体积较大，HanLP不准备发布那么多预训练文本分类模型。
+由于语料库一般领域相关，且BERT模型体积较大，HanLP不准备发布那么多预训练文本分类模型。
 
 欲了解更多训练脚本，请参考 [`tests/train`](https://github.com/hankcs/HanLP/tree/master/tests/train)。更多的使用案例可以在 [`tests/demo`](https://github.com/hankcs/HanLP/tree/master/tests/demo)中找到。文档，RESTful API都在开发中。
 
@@ -353,9 +353,21 @@ classifier.evaluate(CHNSENTICORP_ERNIE_TEST, save_dir=save_dir)
 
 HanLP 的授权协议为 **Apache License 2.0**，可免费用做商业用途。请在产品说明中附加HanLP的链接和授权协议。HanLP受版权法保护，侵权必究。
 
+##### 自然语义（青岛）科技有限公司
+
+HanLP从v1.7版起独立运作，由自然语义（青岛）科技有限公司作为项目主体，主导后续版本的开发，并拥有后续版本的版权。
+
+##### 大快搜索
+
+HanLP v1.3~v1.65版由大快搜索主导开发，继续完全开源，大快搜索拥有相关版权。
+
+##### 上海林原公司
+
+HanLP 早期得到了上海林原公司的大力支持，并拥有1.28及前序版本的版权，相关版本也曾在上海林原公司网站发布。
+
 ## References
 
-[^fasttext]:	A. Joulin, E. Grave, P. Bojanowski, and T. Mikolov, “Bag of Tricks for Efficient Text Classification,” vol. cs.CL. 07-Jul-2016.
+[^fasttext]:  A. Joulin, E. Grave, P. Bojanowski, and T. Mikolov, “Bag of Tricks for Efficient Text Classification,” vol. cs.CL. 07-Jul-2016.
 
 [^bert]: J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, “BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,” arXiv.org, vol. cs.CL. 10-Oct-2018.bert 
 
