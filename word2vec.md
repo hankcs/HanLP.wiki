@@ -4,7 +4,7 @@
 
 请参考调用示例：
 
-- [DemoWord2Vec](https://github.com/hankcs/HanLP/blob/master/src/test/java/com/hankcs/demo/DemoWord2Vec.java)
+- [DemoWord2Vec](https://github.com/hankcs/HanLP/blob/1.x/src/test/java/com/hankcs/demo/DemoWord2Vec.java)
 
 ## 训练
 
