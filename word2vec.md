@@ -20,7 +20,7 @@
 | 词向量 | 语言 | 词汇量 | 维度 | 体积 |
 | --- | --- | --- | --- | --- |
 | [HanLP](https://pan.baidu.com/s/1qYFozrY) | 简体 | 69681 | 300 | 199MB|
-| [fastText](https://s3-us-west-1.amazonaws.com/fasttext-vectors/wiki.zh.vec) | 简繁混合 | 332647 | 300 | 861MB |
+| [fastText](https://dl.fbaipublicfiles.com/fasttext/vectors-crawl/cc.zh.300.vec.gz) | 简繁混合 | 332647 | 300 | 861MB |
 | [polyglot](https://pan.baidu.com/s/1sl0Ze7F) | 简体 | 100004 | 64 | 82MB|
 
 ### 命令行训练
